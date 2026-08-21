@@ -1,4 +1,4 @@
-# Walmart-Data-Analysis-sql
+# Walmart-Sales-Data-Analysis-sql
 
 ##  Purposes of the Project
 This project contains SQL queries to analyze Walmart sales data, focusing on product performance, sales trends, and customer behavior.
