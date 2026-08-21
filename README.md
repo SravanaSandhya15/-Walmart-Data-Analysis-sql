@@ -12,7 +12,7 @@ The dataset consists of **1,000 rows and 17 columns**:
 * **Columns :** `invoice_id`, `branch`, `city`, `customer_type`, `gender`, `product_line`, `unit_price`, `quantity`, `tax_5`, `total`, `date`, `time`, `payment`, `cogs`, `gross_margin_pct`, `gross_income`, `rating`
 
 
-## Project Approach
+##  Project Approach
 
 ### 1. Data Wrangling 
 * Built the `walmart` database structure and created the `sales` table with `NOT NULL` constraints to ensure zero missing/null values.
